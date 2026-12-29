@@ -66,6 +66,16 @@ input[type=range]{width:100%;height:44px;margin:-6px 0;accent-color:#fff;display
 @media(hover:hover) and (pointer:fine) and (min-width:1100px){#keys{display:block}}
 @media(max-width:899px) and (min-height:481px){#rec{top:232px}#top{flex-wrap:wrap}#top{right:10px}#top button{flex:1}#mp{top:106px;right:auto;left:10px;width:96px}#shr{font-size:15px}#lap{top:108px;left:116px;right:auto;text-align:left;width:118px}#spd{left:auto;right:8px;transform:none;top:106px;bottom:auto;width:138px}#lft{left:10px;--w:min(43vw,190px);flex-direction:column-reverse;align-items:start}#gyr{grid-template-columns:auto auto;align-items:center;gap:8px;min-height:44px}#rgt{right:10px;gap:8px}#lev{grid-column:1/3;grid-row:1;width:178px;height:122px}#hb{grid-column:1/3;grid-row:2;display:flex;align-items:center;justify-content:center;gap:8px;width:178px;padding:0 8px}#hb svg{width:46px;height:28px}#brk{width:92px;height:84px;grid-row:3}#gas{width:78px;height:124px;grid-row:3}#toast{top:40%}}
 @media(max-height:480px){#top{display:grid;grid-template-columns:1fr 1fr}#top button{padding:0 8px;font-size:15px}#mp{width:84px}#shr{font-size:14px;min-height:40px}#lap{right:104px;font-size:14px}#lap b{font-size:20px}#spd{width:142px}#lft{--w:min(21vw,43vh)}#rgt{gap:8px}#rgt{right:10px}#lev{width:116px;height:106px;grid-column:2;grid-row:1}#hb{grid-column:1;grid-row:1}#hb svg{width:52px;height:26px}#brk{width:88px;height:74px}#gas{width:76px;height:104px}}
+.acos #stage{position:fixed;flex:none;top:0;left:100%;width:100vh;width:100dvh;height:100vw;height:100dvw;transform-origin:0 0;transform:rotate(90deg)}.acos.inv #stage{top:100%;left:0;transform:rotate(-90deg)}
+.gy{--il:max(14px,env(safe-area-inset-left));--ir:max(14px,env(safe-area-inset-right));--ib:max(12px,env(safe-area-inset-bottom))}.gy.acos{--il:max(14px,env(safe-area-inset-top));--ir:max(14px,env(safe-area-inset-bottom));--ib:12px}.gy.acos.inv{--il:max(14px,env(safe-area-inset-bottom));--ir:max(14px,env(safe-area-inset-top))}
+.gy #rgt{display:contents}.gy #whl,.gy #keys{display:none}.gy #brk,.gy #gas,.gy #hb,.gy #lev{position:absolute}
+.gy #brk{left:var(--il);bottom:var(--ib);width:132px;height:122px}.gy #gas{right:var(--ir);bottom:var(--ib);width:98px;height:158px}
+.gy #hb{left:var(--il);bottom:calc(var(--ib) + 132px);width:132px;justify-items:center;padding:4px 6px 6px;font-size:14px}.gy #hb svg{width:52px;height:26px}
+.gy #lev{right:calc(var(--ir) + 108px);bottom:var(--ib);width:112px;height:102px}.gy #levM b{font-size:50px}
+.gy #lft{left:calc(var(--il) + 142px);bottom:var(--ib);display:block}.gy #gyr{display:grid;grid-template-columns:auto;gap:5px}
+.gy #spd{left:50%;right:auto;top:auto;bottom:4px;transform:translateX(-50%);width:138px}
+.gy #top{display:flex;flex-wrap:nowrap;left:var(--il);right:auto;top:10px}.gy #top button{flex:none;padding:0 9px;font-size:15px}
+.gy #mp{left:auto;right:var(--ir);top:10px;width:84px}.gy #shr{font-size:14px;min-height:36px}.gy #lap{left:auto;right:calc(var(--ir) + 96px);top:12px;width:auto;text-align:right;font-size:14px}.gy #lap b{font-size:22px}.gy #rec{top:62px}.gy #toast{top:30%}
 
 @media(min-width:900px){#go{right:24px;top:24px}}
 </style></head><body>
@@ -827,7 +837,7 @@ const fc={on:false,y:0,p:.3,d:8,h:0,ly:0,lp:0,back:false,pt:new Map(),pin:0};con
 function fcIni(){if(camM==2||fc.on){fc.back=false;return}const r=cam.position.clone().sub(truck.position);r.y-=1;fc.d=clamp(r.length(),3.2,22);fc.p=Math.asin(clamp(r.y/fc.d,-1,1));fc.h=Math.atan2(fw.z,fw.x);fc.y=Math.atan2(r.z,r.x)-fc.h;fc.on=true;fc.back=false}
 function camLibre(dt){if(camM==2)return;fc.h+=adif(Math.atan2(fw.z,fw.x),fc.h)*Math.min(1,dt*4);if(fc.back){const k=Math.min(1,dt*4.5),e=adif(Math.PI,fc.y);fc.y+=e*k;fc.p+=(.2-fc.p)*k;fc.d+=(8-fc.d)*k;if(Math.abs(e)<.05){fc.on=fc.back=false;camP=cam.position.clone();return}}
  const A=fc.h+fc.y,c=Math.cos(fc.p)*fc.d;cam.position.set(truck.position.x+Math.cos(A)*c,truck.position.y+1+Math.sin(fc.p)*fc.d,truck.position.z+Math.sin(A)*c);const m=hAt(cam.position.x,cam.position.z)+.3;if(cam.position.y<m)cam.position.y=m;look.copy(truck.position);look.y+=cam.aspect>1?.9:.2;cam.lookAt(look);if(!fc.back)camP=cam.position.clone()}
-{const h=$('hud'),mv=e=>{const p=fc.pt.get(e.pointerId);if(!p)return;const dx=e.clientX-p[0],dy=e.clientY-p[1];fc.pt.set(e.pointerId,[e.clientX,e.clientY]);if(fc.pt.size==1){if(camM==2){fc.ly=clamp(fc.ly+dx*.005,-2.6,2.6);fc.lp=clamp(fc.lp+dy*.004,-.7,.7)}else{fc.y+=dx*.0075;fc.p=clamp(fc.p+dy*.0055,-.12,1.45)}}else{const q=[...fc.pt.values()],l=Math.hypot(q[0][0]-q[1][0],q[0][1]-q[1][1]);if(fc.pin)fc.d=clamp(fc.d*fc.pin/l,3.2,22);fc.pin=l}},fin=e=>{fc.pt.delete(e.pointerId);fc.pin=0};
+{const h=$('hud'),mv=e=>{const p=fc.pt.get(e.pointerId);if(!p)return;const[dx,dy]=giraP(e.clientX-p[0],e.clientY-p[1]);fc.pt.set(e.pointerId,[e.clientX,e.clientY]);if(fc.pt.size==1){if(camM==2){fc.ly=clamp(fc.ly+dx*.005,-2.6,2.6);fc.lp=clamp(fc.lp+dy*.004,-.7,.7)}else{fc.y+=dx*.0075;fc.p=clamp(fc.p+dy*.0055,-.12,1.45)}}else{const q=[...fc.pt.values()],l=Math.hypot(q[0][0]-q[1][0],q[0][1]-q[1][1]);if(fc.pin)fc.d=clamp(fc.d*fc.pin/l,3.2,22);fc.pin=l}},fin=e=>{fc.pt.delete(e.pointerId);fc.pin=0};
  h.addEventListener('pointerdown',e=>{if(e.target!==h)return;e.preventDefault();try{h.setPointerCapture(e.pointerId)}catch{}fc.pt.set(e.pointerId,[e.clientX,e.clientY]);fc.pin=0;fcIni();$('rec').hidden=false});h.addEventListener('pointermove',mv);h.addEventListener('pointerup',fin);h.addEventListener('pointercancel',fin);
  h.addEventListener('wheel',e=>{e.preventDefault();fcIni();$('rec').hidden=false;fc.d=clamp(fc.d*Math.exp(e.deltaY*.0012),3.2,22)},{passive:false});$('rec').onclick=()=>{fc.ly=fc.lp=0;if(fc.on)fc.back=true;$('rec').hidden=true}}
 /* ---------- barra de despiece ---------- */
@@ -894,11 +904,22 @@ let palT=[];function selDraw(){const q=eng.m,L=$('lev').style;$('mG').textConten
 // reversa: con el vehículo quieto, el freno mantenido pone la marcha atrás; al acelerar vuelve a primera
 let rT=0,avR=0;function reversa(dt,vf){if(P0.moto)return;if(eng.sel>0){if(IN.b&&!IN.g&&!IN.h&&Math.abs(vf)<.5){rT+=dt;if(rT>.4){rT=0;cambio('R')}}else rT=0}
  if(eng.sel<0){if(IN.g){if(vf>-.8)cambio('1');else{IN.g=0;IN.b=1}}else if(IN.b){IN.b=0;IN.g=1}}}
-function onGy(e){if(e.beta==null&&e.gamma==null)return;gyr.seen=1;const b=e.beta*Math.PI/180,g=e.gamma*Math.PI/180,a=(screen.orientation?.angle??window.orientation??0)*Math.PI/180,x=-Math.cos(b)*Math.sin(g),y=Math.sin(b),t=Math.asin(clamp(-(x*Math.cos(a)-y*Math.sin(a)),-1,1))*180/Math.PI;if(gyr.z==null||gyr.ang!=a){gyr.z=Math.abs(t)<20?t:0;gyr.ang=a}const d=t-gyr.z,k=Math.max(0,Math.abs(d)-1.5)/26;gyr.v+=(Math.sign(d)*Math.min(1,k*.6+k*k*.4)-gyr.v)*.35}
-function gyOff(m){gyr.on=false;gyr.v=0;removeEventListener('deviceorientation',onGy);$('gyr').setAttribute('aria-pressed',false);if(m)toast(m,6000)}
+// con giroscopio se maneja en horizontal: si el teléfono sigue en vertical (giro bloqueado), se acuesta la imagen
+let aco=0,acS=1,pfs=0;
+function acosta(){const on=gyr.on&&gyr.seen&&drive,q=on&&innerHeight>innerWidth?acS:0,b=document.body.classList;b.toggle('gy',!!on);b.toggle('acos',!!q);b.toggle('inv',q<0);aco=q}
+addEventListener('resize',acosta);
+const giraP=(x,y)=>aco?[y*aco,-x*aco]:[x,y];
+function onGy(e){if(e.beta==null&&e.gamma==null)return;const b=e.beta*Math.PI/180,g=e.gamma*Math.PI/180,x=-Math.cos(b)*Math.sin(g),y=Math.sin(b);if(!gyr.seen){gyr.seen=1;acosta()}
+ if(aco&&Math.abs(x)>.55&&Math.sign(x)!=acS){acS=Math.sign(x);acosta()}
+ const a=aco?aco*Math.PI/2:(screen.orientation?.angle??window.orientation??0)*Math.PI/180,t=Math.asin(clamp(-(x*Math.cos(a)-y*Math.sin(a)),-1,1))*180/Math.PI;if(gyr.z==null||gyr.ang!=a){gyr.z=!aco&&Math.abs(t)<20?t:0;gyr.ang=a}
+ // en vertical y todavía sin acostar el teléfono, dirección centrada
+ if(aco&&Math.abs(x)<.25&&Math.abs(y)>.5){gyr.v*=.6;return}
+ const d=t-gyr.z,k=Math.max(0,Math.abs(d)-1.5)/26;gyr.v+=(Math.sign(d)*Math.min(1,k*.6+k*k*.4)-gyr.v)*.35}
+async function pantalla(on){try{if(on){if(!matchMedia('(pointer:coarse)').matches||!screen.orientation?.lock||document.fullscreenElement)return;await document.documentElement.requestFullscreen({navigationUI:'hide'});pfs=1;await screen.orientation.lock('landscape')}else if(pfs){pfs=0;screen.orientation.unlock?.();if(document.fullscreenElement)await document.exitFullscreen()}}catch{}}
+function gyOff(m){gyr.on=false;gyr.v=0;gyr.seen=0;removeEventListener('deviceorientation',onGy);$('gyr').setAttribute('aria-pressed',false);pantalla(0);acosta();if(m)toast(m,6000)}
 $('gyr').onclick=async()=>{if(gyr.on)return gyOff('Giroscopio apagado');const no='El giroscopio está bloqueado en este visor. Funciona con el juego subido a una web (https).',E=window.DeviceOrientationEvent;if(!E)return toast('Este dispositivo no tiene giroscopio',4000);
  if(E.requestPermission)try{if(await E.requestPermission()!='granted')return toast('Sin permiso de movimiento. Dentro de Claude está bloqueado, en una web (https) sí anda.',6000)}catch{return toast(no,6000)}
- gyr={on:true,z:null,v:0,seen:0};addEventListener('deviceorientation',onGy);$('gyr').setAttribute('aria-pressed',true);setTimeout(()=>{if(gyr.on&&!gyr.seen)gyOff(matchMedia('(pointer:coarse)').matches?no:'Esta compu no tiene giroscopio');else if(gyr.on)toast('Incliná el teléfono para doblar')},1300)};
+ gyr={on:true,z:null,v:0,seen:0};pantalla(1);addEventListener('deviceorientation',onGy);$('gyr').setAttribute('aria-pressed',true);setTimeout(()=>{if(gyr.on&&!gyr.seen)gyOff(matchMedia('(pointer:coarse)').matches?no:'Esta compu no tiene giroscopio');else if(gyr.on)toast('Poné el teléfono horizontal e inclinalo para doblar')},1300)};
 function readInput(dt,vf){const K=key,w=K.ArrowUp||K.w,s=K.ArrowDown||K.s,l=K.ArrowLeft||K.a,r=K.ArrowRight||K.d;let g=touch.g,b=touch.b;
  if(w)g=1;if(s)b=1;
  IN.g=g?1:0;IN.b=b?1:0;IN.h=!P0.moto&&(K[' ']||touch.h)?1:0;reversa(dt,vf);
