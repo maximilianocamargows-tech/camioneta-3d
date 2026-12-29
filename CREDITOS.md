@@ -6,7 +6,7 @@
 - Obra original: "Kawasaki Z250/Z300", de Ulfangz
 - Fuente: https://sketchfab.com/models/38173a8b42c04a229f66c1ff60197fc3
 - Licencia: Creative Commons Atribución 4.0 Internacional (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
-- Cambios: horquilla, segundo disco, cola, guardabarros, ópticas, colores y cachas modificados o rehechos, menos polígonos y conversión a un formato propio.
+- Cambios: trompa, ópticas, espejos, horquilla, segundo disco, cola, guardabarros, colores y cachas modificados o rehechos, menos polígonos y conversión a un formato propio.
 - Archivo: `a/v4.json`
 
 ### KTM Duke 200 (mecánica)
