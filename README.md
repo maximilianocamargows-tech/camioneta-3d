@@ -49,6 +49,8 @@ En el repositorio, entrá a Settings → Pages, elegí "Deploy from a branch", l
 
 - Motor 3D: [three.js](https://threejs.org) (licencia MIT)
 - Texturas, rocas y cielo: Poly Haven (CC0)
+- Audi A3: “2017 Audi A3 Sportback” de Cashyor (CC BY 4.0), modificado
+- EcoSport: “Ford ecosport 2014 lowpad” de ithaishabarcelo (CC BY 4.0), modificada
 - SRK 400: basada en la Kawasaki Z250/Z300 de Ulfangz (CC BY 4.0), modificada
 - Mecánica de la Duke 200: [MOTOLAB](https://github.com/Tony-CORE/MOTOLAB) (MIT), modificada
 

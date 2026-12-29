@@ -2,6 +2,20 @@
 
 ## Modelos 3D de terceros
 
+### Audi A3 Sportback
+- Obra original: "2017 Audi A3 Sportback", de Cashyor
+- Fuente: https://sketchfab.com/3d-models/2017-audi-a3-sportback-689a3ff946024c4499956102e50b64da
+- Licencia: Creative Commons Atribución 4.0 Internacional (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+- Cambios: menos polígonos, materiales nuevos, techo panorámico agregado, sin logos ni barras de techo, y conversión a un formato propio. Ruedas, interior y mecánica son de este juego.
+- Archivo: `a/v1.json`
+
+### Ford EcoSport
+- Obra original: "Ford ecosport 2014 lowpad", de ithaishabarcelo
+- Fuente: https://sketchfab.com/models/ee25f381ae594e28a8028d48d8615435
+- Licencia: Creative Commons Atribución 4.0 Internacional (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+- Cambios: superficie reparada y suavizada, parrilla rehecha, sin logo, sin interior original, menos polígonos y conversión a un formato propio.
+- Archivo: `a/v2.json`
+
 ### QJ Motor SRK 400
 - Obra original: "Kawasaki Z250/Z300", de Ulfangz
 - Fuente: https://sketchfab.com/models/38173a8b42c04a229f66c1ff60197fc3
