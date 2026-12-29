@@ -15,11 +15,11 @@ Juego de manejo en 3D para el navegador, hecho con three.js. No hay que instalar
 | Tecla | Acción |
 | --- | --- |
 | Flechas o WASD | Manejar |
-| E / Q | Subir / bajar cambio |
+| Abajo, con el auto quieto | Marcha atrás (autos y camioneta) |
 | Espacio | Freno de mano (autos y camioneta) |
 | Arrastrar | Mover la cámara |
 
-En el celular se maneja con los controles de la pantalla. La caja puede ser manual o automática. En la pestaña Imagen se cambia la calidad y se muestran los FPS.
+En el celular se maneja con los controles de la pantalla. La caja es automática y la palanca muestra la marcha. En la pestaña Imagen se cambia la calidad y se muestran los FPS.
 
 ## Probarlo en tu computadora
 
