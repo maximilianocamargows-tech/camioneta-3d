@@ -45,5 +45,9 @@ En el repositorio, entrá a Settings → Pages, elegí "Deploy from a branch", l
 
 - Motor 3D: [three.js](https://threejs.org) (licencia MIT)
 - Texturas, rocas y cielo: Poly Haven (CC0)
+- SRK 400: basada en la Kawasaki Z250/Z300 de Ulfangz (CC BY 4.0), modificada
+- Mecánica de la Duke 200: [MOTOLAB](https://github.com/Tony-CORE/MOTOLAB) (MIT), modificada
+
+El detalle y las licencias completas están en [CREDITOS.md](CREDITOS.md).
 
 Los nombres de marcas y modelos pertenecen a sus dueños. Este proyecto no está asociado a ninguna de ellas.

@@ -1,0 +1,52 @@
+# Créditos
+
+## Modelos 3D de terceros
+
+### QJ Motor SRK 400
+- Obra original: "Kawasaki Z250/Z300", de Ulfangz
+- Fuente: https://sketchfab.com/models/38173a8b42c04a229f66c1ff60197fc3
+- Licencia: Creative Commons Atribución 4.0 Internacional (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+- Cambios: horquilla, segundo disco, cola, guardabarros, ópticas, colores y cachas modificados o rehechos, menos polígonos y conversión a un formato propio.
+- Archivo: `a/v4.json`
+
+### KTM Duke 200 (mecánica)
+- Obra original: MOTOLAB, https://github.com/Tony-CORE/MOTOLAB (commit 9f70cd5)
+- Licencia: MIT, texto completo más abajo
+- Cambios: se tomaron motor, horquilla, frenos, transmisión y amortiguador. Las llantas se rehicieron, y se corrigieron posiciones y materiales. El cuadro, la cola, el tanque, el asiento, el faro y el resto de la carrocería son propios de este juego.
+- Archivo: `a/v3.json`
+
+```
+MIT License
+
+Copyright (c) 2026 MOTOLAB contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+Estos modelos se ofrecen sin garantías, según su licencia. El crédito no implica que sus autores avalen este juego.
+
+## Otros recursos
+- three.js, licencia MIT, https://threejs.org
+- Texturas, rocas y cielo: Poly Haven (CC0), https://polyhaven.com
+
+## Marcas
+Audi, Ford, EcoSport, KTM, Duke, QJ Motor, Kawasaki, Jeep, Gladiator e IKA pertenecen a sus titulares. Se mencionan solo para identificar los vehículos. Este es un juego gratuito hecho por aficionados, sin relación con esas empresas.
+
+## Reclamos
+Si tenés derechos sobre algún contenido, abrí un "issue" en este repositorio.
