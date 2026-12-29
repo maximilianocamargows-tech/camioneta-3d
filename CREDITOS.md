@@ -23,6 +23,13 @@
 - Cambios: trompa, ópticas, espejos, horquilla, segundo disco, cola, guardabarros, colores y cachas modificados o rehechos, menos polígonos y conversión a un formato propio.
 - Archivo: `a/v4.json`
 
+### Casco de moto
+- Obra original: "Elementza Bike Helmet", de BaseOptimal
+- Fuente: https://sketchfab.com/3d-models/elementza-bike-helmet-02cc6c3b10d14048b06a518bb6870c40
+- Licencia: Creative Commons Atribución 4.0 Internacional (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+- Cambios: menos polígonos, rejillas rehechas con textura, materiales nuevos y conversión a un formato propio.
+- Archivo: `a/casco.json`
+
 ### KTM Duke 200 (mecánica)
 - Obra original: MOTOLAB, https://github.com/Tony-CORE/MOTOLAB (commit 9f70cd5)
 - Licencia: MIT, texto completo más abajo
