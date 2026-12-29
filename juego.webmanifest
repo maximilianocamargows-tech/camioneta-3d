@@ -1,0 +1,22 @@
+{
+ "name": "Camioneta 3D",
+ "short_name": "Camioneta 3D",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "background_color": "#17181a",
+ "theme_color": "#17181a",
+ "lang": "es-AR",
+ "icons": [
+  {
+   "src": "a/icono180.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "a/icono512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
