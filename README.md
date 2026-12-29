@@ -28,9 +28,15 @@ Al tocar Manejar se elige la pista. También se puede cambiar en plena manejada 
 | Flechas o WASD | Manejar |
 | Abajo, con el auto quieto | Marcha atrás (autos y camioneta) |
 | Espacio | Freno de mano (autos y camioneta) |
+| Abajo mantenido, con la moto quieta | Retroceder con los pies |
+| T | Panel de física |
 | Arrastrar | Mover la cámara |
 
 En el celular se maneja con los controles de la pantalla. Con el giroscopio activado, el juego se ve en horizontal y se dobla inclinando el teléfono, con el freno a la izquierda y el acelerador a la derecha. La caja es automática y la palanca muestra la marcha. En la pestaña Imagen se cambia la calidad y se muestran los FPS.
+
+## Manejo
+
+En la pestaña Manejo se elige la tracción (4x4, trasera o delantera), la ayuda de contravolante y el panel de física. Los valores y cómo afinarlos están en [FISICA.md](FISICA.md).
 
 ## Pantalla completa
 
