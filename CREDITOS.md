@@ -57,7 +57,7 @@ Estos modelos se ofrecen sin garantías, según su licencia. El crédito no impl
 
 ## Otros recursos
 - three.js, licencia MIT, https://threejs.org
-- Texturas, rocas y cielo: Poly Haven (CC0), https://polyhaven.com
+- Texturas, árboles, rocas y cielo: Poly Haven (CC0), https://polyhaven.com
 
 ## Marcas
 Audi, Ford, EcoSport, KTM, Duke, QJ Motor, Kawasaki, Jeep, Gladiator e IKA pertenecen a sus titulares. Se mencionan solo para identificar los vehículos. Este es un juego gratuito hecho por aficionados, sin relación con esas empresas.

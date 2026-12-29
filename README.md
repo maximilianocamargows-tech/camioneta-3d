@@ -10,6 +10,17 @@ Juego de manejo en 3D para el navegador, hecho con three.js. No hay que instalar
 - KTM Duke 200
 - QJ Motor SRK 400
 
+## Pistas
+
+Al tocar Manejar se elige la pista. También se puede cambiar en plena manejada con el botón Pista. Cada una guarda su mejor vuelta.
+
+| Pista | Largo | Cómo es |
+| --- | --- | --- |
+| Desierto | 430 m | Asfalto y tierra, con vado, salto y trepada |
+| Autódromo | 750 m | Asfalto ancho, con pianitos, tribuna y muro de boxes |
+| Montaña | 940 m | Camino que sube 24 metros, con guardarraíl |
+| Rally en el bosque | 780 m | Barro entre los pinos, con dos vados y cuatro saltos |
+
 ## Controles
 
 | Tecla | Acción |
@@ -48,7 +59,7 @@ En el repositorio, entrá a Settings → Pages, elegí "Deploy from a branch", l
 ## Créditos
 
 - Motor 3D: [three.js](https://threejs.org) (licencia MIT)
-- Texturas, rocas y cielo: Poly Haven (CC0)
+- Texturas, árboles, rocas y cielo: Poly Haven (CC0)
 - Audi A3: “2017 Audi A3 Sportback” de Cashyor (CC BY 4.0), modificado
 - EcoSport: “Ford ecosport 2014 lowpad” de ithaishabarcelo (CC BY 4.0), modificada
 - SRK 400: basada en la Kawasaki Z250/Z300 de Ulfangz (CC BY 4.0), modificada
