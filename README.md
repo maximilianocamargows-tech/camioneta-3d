@@ -21,6 +21,12 @@ Juego de manejo en 3D para el navegador, hecho con three.js. No hay que instalar
 
 En el celular se maneja con los controles de la pantalla. Con el giroscopio activado, el juego se ve en horizontal y se dobla inclinando el teléfono, con el freno a la izquierda y el acelerador a la derecha. La caja es automática y la palanca muestra la marcha. En la pestaña Imagen se cambia la calidad y se muestran los FPS.
 
+## Clima, suciedad y daño
+
+- En la pestaña Escena se elige día, atardecer o noche, y soleado, nublado, lluvia o nieve. De noche, con lluvia y con nieve las luces se prenden solas.
+- Los vehículos se ensucian a medida que se maneja. Se limpian con el control Suciedad.
+- Los choques abollan la chapa, rompen faros y vidrios y restan fuerza. El botón Reparar deja todo como nuevo.
+
 ## Probarlo en tu computadora
 
 Abrir `index.html` con doble clic no alcanza, porque el navegador bloquea la carga de archivos locales. Hay que levantar un servidor en la carpeta del juego:
