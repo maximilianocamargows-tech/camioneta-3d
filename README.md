@@ -9,6 +9,8 @@ Juego de manejo en 3D para el navegador, hecho con three.js. No hay que instalar
 - Ford EcoSport
 - KTM Duke 200
 - QJ Motor SRK 400
+- KTM Super Duke R
+- Honda Twister 300
 
 ## Pistas
 
@@ -69,6 +71,8 @@ En el repositorio, entrá a Settings → Pages, elegí "Deploy from a branch", l
 - Audi A3: “2017 Audi A3 Sportback” de Cashyor (CC BY 4.0), modificado
 - EcoSport: “Ford ecosport 2014 lowpad” de ithaishabarcelo (CC BY 4.0), modificada
 - SRK 400: basada en la Kawasaki Z250/Z300 de Ulfangz (CC BY 4.0), modificada
+- Twister 300: [“Honda Twister 300”](https://sketchfab.com/3d-models/honda-twister-300-00113e0c1e724703ab14ebaaeb9aa1c5) de DevanirGrau, usada con su permiso, modificada
+- Super Duke R: modelo de terceros, usado con permiso de su autor, modificado
 - Casco: “Elementza Bike Helmet” de BaseOptimal (CC BY 4.0), modificado
 - Mecánica de la Duke 200: [MOTOLAB](https://github.com/Tony-CORE/MOTOLAB) (MIT), modificada
 

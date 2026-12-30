@@ -1576,7 +1576,7 @@ function despieceV(t){const H1=HECHO[cur];if(!H1)return;for(const p of H1.px){p.
 function motoSync(dt){const H1=HECHO[cur];if(!H1?.moto)return;H1.fk.quaternion.setFromAxisAngle(H1.ax,car.st*.55);for(const q of H1.rs2)q.w.rotation.z-=((q.fr?car.spin[0]+car.spin[1]:car.spin[2]+car.spin[3])/2)*dt}
 /* ---------- KTM 1290 Super Duke R: malla con texturas propias (a/v5.json + a/v5_N.webp) ----------
  Grupos del archivo: cuerpo (fijo), dir (dobla con el manubrio), ruD y ruT (giran). Posición int16[3], normal int8[4], uv uint16[2], índice uint16. */
-const SUPER=0; // 0 = no aparece en el garage
+const SUPER=1; // 0 = no aparece en el garage
 VH.push({n:'KTM Super Duke R',c:'Super Duke',tag:'1290',mot:'V2',moto:3,m:285,I:[80,98,98],tb:1.5,vl:75,sus:.22,up:.12,cg:[0,.17],tq:140,gr:[2.6,1.9,1.55,1.3,1.13,1.0],fd:4.33,mr:0,red:10000,idle:1400,dial:11,cd:.3,eye:[-.02,1.22,0],r:.309,ax:[.7413,-.7413],tz:.2,pts:[[.9,.45],[-.9,.5],[0,.2]],w:.2,vs:.54,hd:[.72,.83,.05],def:{paint:'#e9e8e4',finish:'gloss',wear:0,rim:'#17181a',mud:0},
  snd:{f:'I--D----',lay:[1300,2500,4200,6600,9400],nc:[9,16,26,38,52],tau:.75,res:1.5,lo:.85}});
 CAJA[5]=CAJA[4];
@@ -1606,8 +1606,7 @@ function haceSuper(id,d){cargaCasco();superMat(d);const V0=VH[id],g=new T.Group(
  const rs=[];for(const[i,x]of V0.ax.entries())for(const s of[1,-1]){const st=new T.Group();st.position.set(x,V0.r,s*V0.tz);g.add(st);rs.push({st,w:new T.Group(),front:!i,x,z:s*V0.tz})}
  return{g,cu,px,ws:rs,fk,ax,rs2,moto:1,malla:1}}
 if(!SUPER)VH.pop();
-/* ---------- Honda Twister 300: malla propia (a/v6.json). Modelo de DevanirGrau en Sketchfab, licencia Standard:
- se puede usar dentro del juego, pero no dejar el archivo para bajar suelto, así que va solo en la copia privada. ----------
+/* ---------- Honda Twister 300: malla propia (a/v6.json). Modelo de DevanirGrau en Sketchfab, usado con su permiso. ----------
  Grupos: cuerpo (fijo), dir (dobla con el manubrio), ruD y ruT (giran). Posición int16[3], normal int8[4], índice uint16. */
 const TWIS=SUPER; // va junto con la 1290: 0 = no aparece en el garage
 VH.push({n:'Honda Twister 300',c:'Twister',tag:'300',mot:'300',moto:1,m:224,I:[58,74,74],tb:3,vl:51.5,sus:.22,up:.12,cg:[0,.16],tq:27.5,gr:[2.75,1.95,1.5,1.23,1.04,.9],fd:6.4,mr:0,red:9000,idle:1400,dial:10,cd:.38,eye:[-.02,1.2,0],r:.302,ax:[.6925,-.6978],tz:.2,pts:[[.9,.45],[-.9,.5],[0,.2]],w:.2,vs:.52,hd:[.62,.82,.05],def:{paint:'#b3090c',finish:'gloss',wear:0,rim:'#17181a',mud:0},
@@ -1778,7 +1777,8 @@ function haceMotoMalla(id,d){cargaCasco();if(id==3)d.mano=[];const V0=VH[id],k=V
  HAYMALLA[2]&&'EcoSport: '+a('https://sketchfab.com/models/ee25f381ae594e28a8028d48d8615435','“Ford ecosport 2014 lowpad”')+' de ithaishabarcelo, '+cc+', modificado.',
  HAYMALLA[3]&&'Duke 200, mecánica: '+a('https://github.com/Tony-CORE/MOTOLAB','MOTOLAB')+', licencia MIT, © 2026 MOTOLAB contributors, modificada.',
  HAYMALLA[4]&&'SRK 400: basada en '+a('https://sketchfab.com/models/38173a8b42c04a229f66c1ff60197fc3','la Kawasaki Z250/Z300')+' de Ulfangz, '+cc+', modificada.',
- TWIS&&'Twister 300: '+a('https://sketchfab.com/3d-models/honda-twister-300-00113e0c1e724703ab14ebaaeb9aa1c5','“Honda Twister 300”')+' de DevanirGrau, licencia Standard de Sketchfab, modificada.',
+ TWIS&&'Twister 300: '+a('https://sketchfab.com/3d-models/honda-twister-300-00113e0c1e724703ab14ebaaeb9aa1c5','“Honda Twister 300”')+' de DevanirGrau, usada con su permiso y modificada. ¡Gracias!',
+ SUPER&&'Super Duke R: modelo de terceros, usado con permiso de su autor y modificado. ¡Gracias!',
  'Casco: '+a('https://sketchfab.com/3d-models/elementza-bike-helmet-02cc6c3b10d14048b06a518bb6870c40','“Elementza Bike Helmet”')+' de BaseOptimal, '+cc+', modificado.',
  'Texturas: Poly Haven (CC0). Motor 3D: three.js (MIT).'].filter(Boolean).join('<br>')+'</p>';$('opts').append(q)}}
 /* ---------- Carrocería de las dos motos según las fotos del dueño ---------- */

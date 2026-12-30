@@ -23,6 +23,19 @@
 - Cambios: trompa, ópticas, espejos, horquilla, segundo disco, cola, guardabarros, colores y cachas modificados o rehechos, menos polígonos y conversión a un formato propio.
 - Archivo: `a/v4.json`
 
+### Honda Twister 300
+- Obra original: "Honda Twister 300", de DevanirGrau
+- Fuente: https://sketchfab.com/3d-models/honda-twister-300-00113e0c1e724703ab14ebaaeb9aa1c5
+- Uso: con permiso del autor. No es un modelo libre: para usarlo fuera de este juego hay que pedírselo a él.
+- Cambios: menos polígonos, materiales nuevos, sin logos ni patente, y conversión a un formato propio.
+- Archivo: `a/v6.json`
+
+### KTM Super Duke R
+- Obra original: modelo de terceros, nombre del autor y enlace a completar
+- Uso: con permiso del autor. No es un modelo libre: para usarlo fuera de este juego hay que pedírselo a él.
+- Cambios: menos polígonos, logos quitados, vidrios y luces rehechos, y conversión a un formato propio.
+- Archivos: `a/v5.json` y `a/v5_0.webp` a `a/v5_8.webp`
+
 ### Casco de moto
 - Obra original: "Elementza Bike Helmet", de BaseOptimal
 - Fuente: https://sketchfab.com/3d-models/elementza-bike-helmet-02cc6c3b10d14048b06a518bb6870c40
@@ -67,7 +80,7 @@ Estos modelos se ofrecen sin garantías, según su licencia. El crédito no impl
 - Texturas, árboles, rocas y cielo: Poly Haven (CC0), https://polyhaven.com
 
 ## Marcas
-Audi, Ford, EcoSport, KTM, Duke, QJ Motor, Kawasaki, Jeep, Gladiator e IKA pertenecen a sus titulares. Se mencionan solo para identificar los vehículos. Este es un juego gratuito hecho por aficionados, sin relación con esas empresas.
+Audi, Ford, EcoSport, KTM, Duke, QJ Motor, Kawasaki, Honda, Twister, Jeep, Gladiator e IKA pertenecen a sus titulares. Se mencionan solo para identificar los vehículos. Este es un juego gratuito hecho por aficionados, sin relación con esas empresas.
 
 ## Reclamos
 Si tenés derechos sobre algún contenido, abrí un "issue" en este repositorio.
